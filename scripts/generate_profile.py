@@ -7,10 +7,8 @@ A failed fetch must not replace previously valid statistics with empty data.
 from __future__ import annotations
 
 import hashlib
-import io
 import json
 import os
-import re
 import sys
 from collections import Counter
 from datetime import datetime, timezone
@@ -18,8 +16,6 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlencode, urlparse
 from urllib.request import Request, urlopen
-
-from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
@@ -251,46 +247,11 @@ def refresh_metrics(user, now):
     write_changed(path, render_metrics(stats, now.strftime("%Y-%m-%d %H:%M"), digest))
 
 
-def refresh_avatar(user):
-    url = user["avatar_url"]
-    if urlparse(url).scheme != "https" or urlparse(url).hostname != "avatars.githubusercontent.com":
-        raise ValueError("Unexpected avatar URL")
-    raw = request(url, authenticated=False)
-    with Image.open(io.BytesIO(raw)) as source:
-        # Fit to a rectangular character grid; glyph cells are taller than wide.
-        gray = ImageOps.grayscale(ImageOps.fit(source.convert("RGB"), (34, 24)))
-        gray = ImageOps.autocontrast(gray)
-        pixels = list(gray.getdata())
-    chars = " .:-=+*#%@"
-    for theme, color, base in [("dark", "#a6ded5", "#0c1520"), ("light", "#236d70", "#f1f6f8")]:
-        path = ASSETS / f"header-{theme}.svg"
-        text = path.read_text(encoding="utf-8")
-        rows = ['<g aria-label="ASCII rendering of GitHub avatar">'
-                f'<rect x="698" y="43" width="194" height="176" rx="7" fill="{base}" stroke="{color}" opacity=".92"/>']
-        for r in range(24):
-            line = "".join(chars[pixels[r*34+c] * (len(chars)-1) // 255] for c in range(34))
-            rows.append(f'<text x="705" y="{55+r*6.9:.1f}" font-size="8.5" '
-                        f'textLength="180" lengthAdjust="spacingAndGlyphs" '
-                        f'xml:space="preserve" fill="{color}">{escape(line)}</text>')
-        rows.append("</g>")
-        content = "<!-- AVATAR_START -->\n" + "\n".join(rows) + "\n<!-- AVATAR_END -->"
-        new, count = re.subn(r"<!-- AVATAR_START -->.*?<!-- AVATAR_END -->",
-                             lambda _: content, text, flags=re.S)
-        if count != 1:
-            raise ValueError(f"Expected one avatar block in {path.name}")
-        write_changed(path, new)
-
-
 def main():
     now = datetime.now(timezone.utc)
     user = api(f"/users/{USER}")
     # Metrics are authoritative; a failure stops the run before any git commit.
     refresh_metrics(user, now)
-    try:
-        refresh_avatar(user)
-    except (OSError, ValueError, KeyError) as exc:
-        # Avatar unavailability must not discard valid metrics or a prior portrait.
-        print(f"Avatar unchanged ({type(exc).__name__}).", file=sys.stderr)
 
 
 if __name__ == "__main__":
