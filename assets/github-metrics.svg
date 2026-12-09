@@ -1,1 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="140" viewBox="0 0 960 140" role="img" aria-labelledby="title"><title id="title">GitHub metrics awaiting first successful refresh</title><rect x="1" y="1" width="958" height="138" rx="12" fill="#101b27" stroke="#456675"/><g font-family="system-ui,sans-serif"><text x="30" y="42" fill="#a8ded5" font-size="20" font-weight="700">DEVELOPMENT INTELLIGENCE</text><text x="30" y="78" fill="#e0ecf2" font-size="16">Awaiting first successful GitHub data refresh.</text><text x="30" y="104" fill="#a5bac6" font-size="14">No estimated or sample statistics are displayed.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="595" viewBox="0 0 960 595" role="img" aria-labelledby="title desc">
+<title id="title">GitHub development intelligence</title>
+<desc id="desc">Public repository statistics, GitHub-visible contributions, language distribution and recently pushed public projects.</desc>
+<!-- DATA_HASH=7f3992d225bb5f8e77642832597e57d184a1d379868c65b43cbc6055495f5163 ACTIVITY=complete -->
+<rect x="1" y="1" width="958" height="593" rx="12" fill="#101b27" stroke="#456675"/>
+<g font-family="system-ui,sans-serif">
+<text x="30" y="38" font-size="22" fill="#a8ded5" font-weight="700" text-anchor="start">DEVELOPMENT INTELLIGENCE</text>
+<text x="930" y="38" font-size="13" fill="#91aebd" font-weight="400" text-anchor="end">GITHUB API</text>
+<rect x="30" y="56" width="290" height="69" rx="6" fill="#192b38" stroke="#365461"/>
+<text x="44" y="85" font-size="24" fill="#b6e2dc" font-weight="700" text-anchor="start">38</text>
+<text x="44" y="109" font-size="13" fill="#b2c6d1" font-weight="400" text-anchor="start">Public repositories</text>
+<rect x="335" y="56" width="290" height="69" rx="6" fill="#192b38" stroke="#365461"/>
+<text x="349" y="85" font-size="24" fill="#b6e2dc" font-weight="700" text-anchor="start">11</text>
+<text x="349" y="109" font-size="13" fill="#b2c6d1" font-weight="400" text-anchor="start">Public repo stars</text>
+<rect x="640" y="56" width="290" height="69" rx="6" fill="#192b38" stroke="#365461"/>
+<text x="654" y="85" font-size="24" fill="#b6e2dc" font-weight="700" text-anchor="start">4</text>
+<text x="654" y="109" font-size="13" fill="#b2c6d1" font-weight="400" text-anchor="start">Followers</text>
+<rect x="30" y="136" width="290" height="69" rx="6" fill="#192b38" stroke="#365461"/>
+<text x="44" y="165" font-size="24" fill="#b6e2dc" font-weight="700" text-anchor="start">1,160</text>
+<text x="44" y="189" font-size="13" fill="#b2c6d1" font-weight="400" text-anchor="start">Visible contributions</text>
+<rect x="335" y="136" width="290" height="69" rx="6" fill="#192b38" stroke="#365461"/>
+<text x="349" y="165" font-size="24" fill="#b6e2dc" font-weight="700" text-anchor="start">143</text>
+<text x="349" y="189" font-size="13" fill="#b2c6d1" font-weight="400" text-anchor="start">Pull requests</text>
+<rect x="640" y="136" width="290" height="69" rx="6" fill="#192b38" stroke="#365461"/>
+<text x="654" y="165" font-size="24" fill="#b6e2dc" font-weight="700" text-anchor="start">0</text>
+<text x="654" y="189" font-size="13" fill="#b2c6d1" font-weight="400" text-anchor="start">PR reviews</text>
+<text x="30" y="232" font-size="15" fill="#c7dbe4" font-weight="600" text-anchor="start">Monthly activity · current and previous 11 calendar months (UTC)</text>
+<rect x="45" y="337.00" width="44" height="0.00" rx="2" fill="#73c8bb"/>
+<text x="67" y="330" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">0</text>
+<text x="67" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-01</text>
+<rect x="120" y="337.00" width="44" height="0.00" rx="2" fill="#73c8bb"/>
+<text x="142" y="330" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">0</text>
+<text x="142" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-02</text>
+<rect x="195" y="335.69" width="44" height="1.31" rx="2" fill="#73c8bb"/>
+<text x="217" y="329" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">12</text>
+<text x="217" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-03</text>
+<rect x="270" y="337.00" width="44" height="0.00" rx="2" fill="#73c8bb"/>
+<text x="292" y="330" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">0</text>
+<text x="292" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-04</text>
+<rect x="345" y="336.89" width="44" height="0.11" rx="2" fill="#73c8bb"/>
+<text x="367" y="330" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">1</text>
+<text x="367" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-05</text>
+<rect x="420" y="336.34" width="44" height="0.66" rx="2" fill="#73c8bb"/>
+<text x="442" y="329" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">6</text>
+<text x="442" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-06</text>
+<rect x="495" y="333.17" width="44" height="3.83" rx="2" fill="#73c8bb"/>
+<text x="517" y="326" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">35</text>
+<text x="517" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-07</text>
+<rect x="570" y="259.00" width="44" height="78.00" rx="2" fill="#73c8bb"/>
+<text x="592" y="252" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">712</text>
+<text x="592" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-08</text>
+<rect x="645" y="333.60" width="44" height="3.40" rx="2" fill="#73c8bb"/>
+<text x="667" y="327" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">31</text>
+<text x="667" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-09</text>
+<rect x="720" y="336.45" width="44" height="0.55" rx="2" fill="#73c8bb"/>
+<text x="742" y="329" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">5</text>
+<text x="742" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-10</text>
+<rect x="795" y="307.53" width="44" height="29.47" rx="2" fill="#73c8bb"/>
+<text x="817" y="301" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">269</text>
+<text x="817" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-11</text>
+<rect x="870" y="327.25" width="44" height="9.75" rx="2" fill="#73c8bb"/>
+<text x="892" y="320" font-size="11" fill="#c5dbe5" font-weight="400" text-anchor="middle">89</text>
+<text x="892" y="355" font-size="11" fill="#9eb5c1" font-weight="400" text-anchor="middle">26-12</text>
+<text x="30" y="387" font-size="15" fill="#c7dbe4" font-weight="600" text-anchor="start">Source-language distribution · owned public non-fork repositories</text>
+<rect x="30.00" y="403" width="573.84" height="13" fill="#73c8bb"/>
+<circle cx="35" cy="433" r="4" fill="#73c8bb"/>
+<text x="45" y="437" font-size="13" fill="#bdcfd8" font-weight="400" text-anchor="start">Python  63.8%</text>
+<rect x="603.84" y="403" width="268.73" height="13" fill="#6f9cd3"/>
+<circle cx="340" cy="433" r="4" fill="#6f9cd3"/>
+<text x="350" y="437" font-size="13" fill="#bdcfd8" font-weight="400" text-anchor="start">TypeScript  29.9%</text>
+<rect x="872.57" y="403" width="30.24" height="13" fill="#d9b96f"/>
+<circle cx="645" cy="433" r="4" fill="#d9b96f"/>
+<text x="655" y="437" font-size="13" fill="#bdcfd8" font-weight="400" text-anchor="start">PLpgSQL  3.4%</text>
+<rect x="902.80" y="403" width="9.04" height="13" fill="#b6a0d7"/>
+<circle cx="35" cy="455" r="4" fill="#b6a0d7"/>
+<text x="45" y="459" font-size="13" fill="#bdcfd8" font-weight="400" text-anchor="start">Vue  1.0%</text>
+<rect x="911.84" y="403" width="5.05" height="13" fill="#a2b9c9"/>
+<circle cx="340" cy="455" r="4" fill="#a2b9c9"/>
+<text x="350" y="459" font-size="13" fill="#bdcfd8" font-weight="400" text-anchor="start">CSS  0.6%</text>
+<rect x="916.89" y="403" width="13.11" height="13" fill="#7c8c9b"/>
+<circle cx="645" cy="455" r="4" fill="#7c8c9b"/>
+<text x="655" y="459" font-size="13" fill="#bdcfd8" font-weight="400" text-anchor="start">Other  1.5%</text>
+<text x="30" y="491" font-size="15" fill="#c7dbe4" font-weight="600" text-anchor="start">Recently pushed public projects</text>
+<text x="30" y="515" font-size="15" fill="#b6e2dc" font-weight="600" text-anchor="start">onlinewebibs</text>
+<text x="30" y="535" font-size="12" fill="#9eb5c1" font-weight="400" text-anchor="start">2026-12-02</text>
+<text x="335" y="515" font-size="15" fill="#b6e2dc" font-weight="600" text-anchor="start">portable</text>
+<text x="335" y="535" font-size="12" fill="#9eb5c1" font-weight="400" text-anchor="start">2026-11-27</text>
+<text x="640" y="515" font-size="15" fill="#b6e2dc" font-weight="600" text-anchor="start">TIRD</text>
+<text x="640" y="535" font-size="12" fill="#9eb5c1" font-weight="400" text-anchor="start">2026-11-18</text>
+<text x="30" y="575" font-size="12" fill="#9eb5c1" font-weight="400" text-anchor="start">Data snapshot: 2026-12-09 07:21 UTC · source: GitHub API</text>
+</g></svg>

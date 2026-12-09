@@ -17,7 +17,32 @@
 <path d="M43 224H615" stroke="#385761"/>
 <text x="43" y="249" font-size="13" fill="#79d2c0">ELECTRONICS / SOFTWARE / DATA / AUTOMATION</text>
 <!-- AVATAR_START -->
-<g aria-label="AF monogram"><rect x="737" y="73" width="116" height="116" rx="8" fill="#0c1520" stroke="#79d2c0"/><g stroke="#79d2c0" opacity=".7"><path d="M753 61V73M753 189V201M725 89H737M853 89H865"/><path d="M774 61V73M774 189V201M725 110H737M853 110H865"/><path d="M795 61V73M795 189V201M725 131H737M853 131H865"/><path d="M816 61V73M816 189V201M725 152H737M853 152H865"/><path d="M837 61V73M837 189V201M725 173H737M853 173H865"/></g><text x="795" y="150" text-anchor="middle" font-size="52" font-weight="800" fill="#79d2c0">AF</text></g>
+<g aria-label="ASCII rendering of GitHub avatar"><rect x="698" y="43" width="194" height="176" rx="7" fill="#0c1520" stroke="#a6ded5" opacity=".92"/>
+<text x="705" y="55.0" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">++**###%%%%%%#**+**##%%%%%%####**+</text>
+<text x="705" y="61.9" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">+**###%%%%%%%=-+**++++#%%%%%###***</text>
+<text x="705" y="68.8" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">**###%%%%%%%*-=+**++=--=*%%%%###**</text>
+<text x="705" y="75.7" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">**###%%%%%#+==+*#*+==---=+#%%%###*</text>
+<text x="705" y="82.6" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">**##%%%%%#*:--+####*-...-+*#%%%##*</text>
+<text x="705" y="89.5" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">*###%%%%#*=::.-=++**=::  .=###%###</text>
+<text x="705" y="96.4" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">*##%%%%%#*-..:=+=-=++=:. .-=######</text>
+<text x="705" y="103.3" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">*##%%%%%%*...:=++=-:-=-.. -+*%#%##</text>
+<text x="705" y="110.2" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">*##%%%%%%= .:-=*+=-:::-:..:+*%%%##</text>
+<text x="705" y="117.1" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">*##%%%%%%-  ..-=++=-:.:=-.:**#%%##</text>
+<text x="705" y="124.0" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">*##%%%%%%-  ...::-==::.-=-:*##%%##</text>
+<text x="705" y="130.9" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">*##%%%%%%- .:::::.::...-==-*%%%%##</text>
+<text x="705" y="137.8" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">*###%%%%%- ..:-==--::..:-=-+#%%%##</text>
+<text x="705" y="144.7" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">**##%%%%#:  .:-==+=-:..:===*#%%%##</text>
+<text x="705" y="151.6" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">**###%%%%-  ..-===-:.::++--+#%%%##</text>
+<text x="705" y="158.5" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">**###%%%#=   .::----::---:+#%%%%##</text>
+<text x="705" y="165.4" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">**####%#=:  :------===-.-=%%%%%%##</text>
+<text x="705" y="172.3" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">+**####*-.  .......:=*..*%%%%%%###</text>
+<text x="705" y="179.2" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">+**####+==.      .:-++.*%%%%%%%##*</text>
+<text x="705" y="186.1" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">++***+**#*        .:=-*@%%%%%%##**</text>
+<text x="705" y="193.0" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">=+++++##*:       .-=**%#%%%%%###**</text>
+<text x="705" y="199.9" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">=++=-==-.       .:+#%%%%%%%%###**+</text>
+<text x="705" y="206.8" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">-=-:...          .-=++########***+</text>
+<text x="705" y="213.7" font-size="8.5" textLength="180" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#a6ded5">:--::..         ::=+*+=%####****++</text>
+</g>
 <!-- AVATAR_END -->
 <text x="795" y="251" text-anchor="middle" font-size="12" fill="#93b5c4">@firmeen</text>
 </g></svg>
