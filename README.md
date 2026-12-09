@@ -1,115 +1,267 @@
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-dark.svg" width="100%" alt="FIRMEEN — Afimeen Usman. Electronics, software, data and automation.">
+  </picture>
 
-# Firmeen
+# Afimeen Usman
 
-**Building practical systems around data, backend, automation, and business workflows.**
+**Electronics Engineering | Software Development, Data & Workflow Automation**
 
-`Data Engineering` · `Backend Systems` · `Dashboards` · `Automation` · `Applied AI`
+I build practical systems that connect hardware, software and data — from collecting and organizing information to automating business operations and developing embedded devices.
 
-<br />
+Bangkok, Thailand · Electronics Engineering student at KMITL
 
-<img src="https://komarev.com/ghpvc/?username=firmeen&label=PROFILE+VIEWS&style=for-the-badge" alt="Profile views" />
-
-</div>
-
----
-
-## Focus
-
-<div align="center">
-
-**Data Pipelines & Analytics** &nbsp;•&nbsp; **Backend APIs & Integrations** &nbsp;•&nbsp; **Dashboards & Internal Tools** &nbsp;•&nbsp; **Automation & Applied AI**
+[Experience](#professional-experience) · [Projects](#selected-projects) · [Skills](#technical-toolkit) · [GitHub activity](#github-activity) · [Contact](#contact)
 
 </div>
 
----
+## What I do
 
-## Tech Stack
+| Area | What it means in practice |
+| --- | --- |
+| **Software Engineering** | Build applications, backend services and integrations that help systems work together. |
+| **Data Intelligence** | Turn complex information into organized, reliable data for analysis and decisions. |
+| **Automation Engineering** | Reduce repetitive work through automated processes, monitoring and recovery. |
+| **Geospatial Intelligence** | Use maps and location-based information to understand environmental conditions and risks. |
+| **Electronics Engineering** | Connect microcontrollers, sensors and physical devices with software. |
 
-### 1. Programming & Web Development
+## Professional experience
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=111111" alt="C" />
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
+| Organization & role | Period | Focus |
+| --- | --- | --- |
+| **Dhipaya Insurance PCL.** — TIP Data Intelligence Intern | Apr–Oct 2026 | Developed software and data solutions for insurance intelligence, market analysis and risk monitoring. |
+| **Dhipaya Insurance PCL.** — RPA Intern, IT and Process Innovation | Apr–Jul 2025 | Automated business workflows with Python and Power Automate; supported requirements, testing and documentation. |
+| **KMITL, Department of Electronics** — Teaching Assistant | 2024–2025 | Guided students in practical soldering laboratory sessions. |
 
-### 2. Data, Database & Scientific Computing
+## Selected projects
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge" alt="MATLAB" />
-  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
-</p>
+### Industry systems
 
-### 3. Cloud, DevOps & Development Tools
+Selected internship contributions, described at a high level. Business benefits below describe intended uses, not measured savings or commercial results. Internal code, data and system details are not included.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Platform" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Docker_Desktop-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Desktop" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-</p>
+#### TQM — Motor Insurance Competitive Intelligence
 
-### 4. Embedded Systems & IoT
+Helps teams compare motor insurance pricing, coverage and products across insurers.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/ESP8266-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP8266" />
-  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" />
-  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-  <img src="https://img.shields.io/badge/Arduino_IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE" />
-  <img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP-IDF" />
-  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO" />
-  <img src="https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32CubeIDE" />
-  <img src="https://img.shields.io/badge/STM32CubeProgrammer-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32CubeProgrammer" />
-</p>
+**My contribution:** Built data extraction and normalization workflows, resolved inconsistent vehicle identities and developed comparative analytics dashboards.
 
-### 5. Electronics, CAD & Simulation
+<details>
+<summary>Technical details</summary>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/EasyEDA-1765F6?style=for-the-badge" alt="EasyEDA" />
-  <img src="https://img.shields.io/badge/Altium_Designer-A5915F?style=for-the-badge&logo=altiumdesigner&logoColor=white" alt="Altium Designer" />
-  <img src="https://img.shields.io/badge/Autodesk_Eagle-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" alt="Autodesk Eagle" />
-  <img src="https://img.shields.io/badge/LTspice-900028?style=for-the-badge" alt="LTspice" />
-  <img src="https://img.shields.io/badge/Proteus-1C79B3?style=for-the-badge" alt="Proteus" />
-  <img src="https://img.shields.io/badge/Tinkercad_Circuits-1477D1?style=for-the-badge&logo=autodesk&logoColor=white" alt="Tinkercad Circuits" />
-  <img src="https://img.shields.io/badge/Fusion_360-FF6B00?style=for-the-badge&logo=autodesk&logoColor=white" alt="Fusion 360" />
-  <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD" />
-  <img src="https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge" alt="MATLAB" />
-</p>
+- Asynchronous GraphQL data extraction, vehicle identity resolution and product normalization.
+- Python and Polars for processing; Next.js and Supabase for analytical dashboards.
+- Analysis of premium positioning, coverage and product differentiation.
 
+</details>
 
+#### DBD — Corporate Data Engineering Platform
+
+Organizes company profiles, business relationships and financial information into structured datasets suitable for analysis.
+
+**My contribution:** Designed multi-stage ingestion, relational data models, validation and resumable processing so long-running jobs can recover from interruptions.
+
+<details>
+<summary>Technical details</summary>
+
+- Python asynchronous workflows, MySQL relational modeling and data transformation.
+- Persistent execution state, integrity validation, fault recovery and controlled schema migrations.
+
+</details>
+
+#### OIC — Multidimensional Insurance Data Platform
+
+Makes complex insurance data easier to extract, organize and report on.
+
+**My contribution:** Developed automated discovery of data structures, parallel extraction, progress tracking and authentication recovery for resumable collection.
+
+<details>
+<summary>Technical details</summary>
+
+- XMLA and MDX queries across OLAP dimensions and measures.
+- Query partitioning, persistent checkpoints and multidimensional result reconstruction.
+- Shared session management, independent authentication recovery and Excel reporting.
+
+</details>
+
+#### Flood Intelligence — Geospatial Monitoring & Analytics
+
+Brings rainfall, water levels and reservoir information together on an interactive map to support location-based risk monitoring.
+
+**My contribution:** Developed a historical data pipeline, coordinate-based mapping, validation and a web dashboard for hydrological monitoring.
+
+<details>
+<summary>Technical details</summary>
+
+- Python, Flask REST API and OpenLayers.
+- Temporal normalization, historical archiving and scheduled updates.
+- Geospatial visualization and hydrological risk classification.
+
+</details>
+
+#### e-GP — Government Procurement Intelligence
+
+Helps teams follow relevant public procurement projects, identify changes and receive timely notifications.
+
+**My contribution:** Developed project discovery, document extraction, status tracking, change detection and automated email reporting.
+
+<details>
+<summary>Technical details</summary>
+
+- Python and Selenium for stateful discovery and extraction.
+- Incremental tracking, scheduled re-evaluation, duplicate prevention and status-based alerts.
+
+</details>
+
+### Engineering & innovation
+
+| Project | My contribution |
+| --- | --- |
+| **[BioTrack](https://github.com/firmeen/biotrack_s2)** · 2025 | Built an STM32-based physiological monitoring prototype for heart rate, temperature and infrared sensor data, with a Flask API and dashboard. |
+| **ECHOMOVE** · 2024 | Served as CTO of an accessibility-focused startup competition project; led technical planning, architecture and Flutter/Dart mobile development. |
+| **Sense Engineer** · 2023 | Designed robot structures and mechanisms using CAD; contributed to sensor, motor and microcontroller integration for manual and autonomous operation. |
+
+### More public work
+
+- **[Portable](https://github.com/firmeen/portable)** — Developer environment setup and portable tooling.
+- **[K-estate](https://github.com/firmeen/K-estate)** — Real-estate web project.
+- [Browse public repositories](https://github.com/firmeen?tab=repositories) for more code and ongoing experiments.
+
+## How I approach engineering
+
+<img src="assets/architecture.svg" width="100%" alt="Engineering approach: understand the problem, design, build, validate and improve, then deliver practical solutions.">
+
+The diagram describes my general approach, rather than the architecture of a specific company system.
+
+| Principle | Why it matters |
+| --- | --- |
+| Reliability & recovery | A system should handle interruptions and resume where appropriate. |
+| Data integrity | Information should be consistent, accurate and validated. |
+| Scalability | Designs should accommodate increasing workloads when needed. |
+| Maintainability | Other developers should be able to understand and improve the system. |
+| Observability | Progress, failures and system behavior should be visible. |
+| Practicality | Choose tools and complexity according to the problem, not the trend. |
+
+## Technical toolkit
+
+**Core tools:** Python · SQL · C/C++ · JavaScript/TypeScript · MySQL · Next.js · STM32 · Git
+
+The following categories include technologies, methods and tools listed in my CV or existing profile. They are not proficiency ratings.
+
+<details>
+<summary><strong>Programming languages</strong></summary>
+
+Python · SQL · C/C++ · JavaScript · TypeScript · Dart · MATLAB
+
+</details>
+<details>
+<summary><strong>Software & web development</strong></summary>
+
+Node.js · FastAPI · Flask · React · Next.js · Tailwind CSS · Flutter · REST API · GraphQL
+
+</details>
+<details>
+<summary><strong>Data engineering & analytics</strong></summary>
+
+ETL · Data Pipelines · Data Modeling · OLAP · XMLA · MDX · Polars · pandas · Anaconda
+
+</details>
+<details>
+<summary><strong>Databases & storage</strong></summary>
+
+PostgreSQL · MySQL · SQLite · Supabase · MongoDB · Firebase · SQLAlchemy · Alembic
+
+</details>
+<details>
+<summary><strong>Automation & system engineering</strong></summary>
+
+Power Automate · Selenium · Chrome DevTools Protocol · Workflow Orchestration · Textual · Rich · System Architecture · Async Programming · Parallel Processing · Concurrency · Checkpointing · Retry & Recovery · Data Validation
+
+</details>
+<details>
+<summary><strong>Cloud & developer tools</strong></summary>
+
+Google Cloud · Vercel · Cloudflare · Docker · Git · GitHub · VS Code · Postman · PowerShell
+
+</details>
+<details>
+<summary><strong>Embedded systems & IoT</strong></summary>
+
+ESP32 · ESP8266 · STM32 · Arduino · Raspberry Pi
+
+</details>
+<details>
+<summary><strong>Embedded development tools</strong></summary>
+
+ESP-IDF · PlatformIO · Arduino IDE · STM32CubeIDE · STM32CubeProgrammer
+
+</details>
+<details>
+<summary><strong>PCB design & circuit simulation</strong></summary>
+
+EasyEDA · Altium Designer · Autodesk EAGLE · LTspice · Proteus · Tinkercad Circuits
+
+</details>
+<details>
+<summary><strong>Mechanical design & CAD</strong></summary>
+
+Fusion 360 · AutoCAD
+
+</details>
+
+## GitHub activity
+
+<img src="assets/github-metrics.svg" width="100%" alt="GitHub development metrics: public repositories, stars, followers, visible contributions, monthly activity, language distribution and recent public projects.">
+
+Statistics are generated from GitHub data, not self-assessed skill scores. Language distribution measures source bytes across owned public, non-fork repositories, not proficiency. Contribution activity reflects what the GitHub API returns and may include anonymized private activity if enabled; no private repository names or contents are displayed.
+
+[Contribution history](https://github.com/firmeen#js-contribution-activity) · [Public repositories](https://github.com/firmeen?tab=repositories)
+
+## Areas of interest
+
+Integrated circuits and analog electronics · Signal processing · Reliable data systems · Developer tooling · Practical business software
+
+## Education
+
+**King Mongkut's Institute of Technology Ladkrabang (KMITL)**  
+B.Eng. in Electronics Engineering · Currently studying
+
+## Leadership & teamwork
+
+| Role | Experience |
+| --- | --- |
+| Event Chairperson — 3K Sport, Oct 2025 | Planned and coordinated activities across KMITL, KMUTT and KMUTNB. |
+| Documentation Officer & Mechanical Designer — Robot Club, 2024–2025 | Supported engineering documentation and robotic mechanism development. |
+| Secretary — Muslim Club, 2024–2025 | Coordinated meetings, schedules and communication. |
+
+<details>
+<summary>Additional work experience</summary>
+
+- Waiter — Melbourne House Bangkok (part-time)
+- Front Office — PAAK Hotel (part-time)
+- Dormitory Assistant — KMITL Dormitory (part-time)
+
+These roles provided experience in service, communication and day-to-day operations.
+
+</details>
+
+## Honors & achievements
+
+| Recognition | Event |
+| --- | --- |
+| **2nd Runner-Up** | Bitkub Ventures Startup Competition, 2024 (ECHOMOVE) |
+| **Strongest Lifting Robot Award** | Freshy Robot Competition, 2023 (Sense Engineer) |
+| **Physics Olympiad — Camp II Selection** | POSN Foundation |
 
 ## Contact
 
+Open to conversations about engineering, software, data and practical technology.
+
+[GitHub @firmeen](https://github.com/firmeen) · [Email](mailto:Afirmeen13.us@gmail.com)
+
 <div align="center">
 
-<a href="https://www.instagram.com/ae.crel/">
-  <img src="https://img.shields.io/badge/Instagram-@ae.crel-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram ae.crel" />
-</a>
-<a href="https://line.me/ti/p/~firmeenusm">
-  <img src="https://img.shields.io/badge/LINE-firmeenusm-00C300?style=for-the-badge&logo=line&logoColor=white" alt="LINE firmeenusm" />
-</a>
-<img src="https://img.shields.io/badge/Facebook-Afirmeen_Usman-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Afirmeen Usman" />
-
-<br /><br />
-
-**GitHub:** [@firmeen](https://github.com/firmeen)
+**Design with purpose. Build with precision.**
 
 </div>

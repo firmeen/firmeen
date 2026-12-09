@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+<title id="title">FIRMEEN — Engineering Beyond Code</title><desc id="desc">Afimeen Usman, electronics engineering, software development, data and automation.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#203542" stroke-width="1"/></pattern><linearGradient id="name" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d6f4ee"/><stop offset="1" stop-color="#79d2c0"/></linearGradient><style>
+.signal{stroke-dasharray:12 230;animation:signal 12s linear infinite}@keyframes signal{to{stroke-dashoffset:-242}}@media(prefers-reduced-motion:reduce){.signal{animation:none}}
+</style></defs>
+<rect x="1" y="1" width="958" height="278" rx="14" fill="#0c1520" stroke="#385761"/>
+<rect x="8" y="8" width="944" height="264" rx="8" fill="url(#grid)" opacity=".6"/>
+<g fill="none" stroke="#385761" stroke-width="1.5"><path d="M20 45V20H80M880 20H940V45M20 235V260H80M880 260H940V235"/><circle cx="795" cy="131" r="104" stroke-dasharray="3 6"/><circle cx="795" cy="131" r="92"/><path d="M620 54H665L690 79M620 206H665L690 181M890 131H930"/></g>
+<path class="signal" d="M620 54H665L690 79L795 131L890 131H930" stroke="#79d2c0" stroke-width="2" fill="none" opacity=".65"/>
+<g font-family="ui-monospace,Consolas,monospace">
+<text x="43" y="44" font-size="12" letter-spacing="2.5" fill="#93b5c4">PERSONAL ENGINEERING PORTFOLIO</text>
+<text x="43" y="78" font-size="15" fill="#79d2c0">HELLO WORLD. I'M</text>
+<text x="45" y="155" font-size="78" font-weight="900" letter-spacing="-4" fill="#20434d">FIRMEEN</text><text x="43" y="153" font-size="78" font-weight="900" letter-spacing="-4" fill="#20434d">FIRMEEN</text><text x="41" y="151" font-size="78" font-weight="900" letter-spacing="-4" fill="#20434d">FIRMEEN</text><text x="39" y="149" font-size="78" font-weight="900" letter-spacing="-4" fill="#20434d">FIRMEEN</text>
+<text x="38" y="148" font-size="78" font-weight="900" letter-spacing="-4" fill="url(#name)">FIRMEEN</text>
+<text x="43" y="179" font-size="20" font-weight="700" fill="#d6f4ee">AFIMEEN USMAN</text>
+<text x="43" y="207" font-size="14" fill="#93b5c4">ENGINEERING BEYOND CODE</text>
+<path d="M43 224H615" stroke="#385761"/>
+<text x="43" y="249" font-size="13" fill="#79d2c0">ELECTRONICS / SOFTWARE / DATA / AUTOMATION</text>
+<!-- AVATAR_START -->
+<g aria-label="AF monogram"><rect x="737" y="73" width="116" height="116" rx="8" fill="#0c1520" stroke="#79d2c0"/><g stroke="#79d2c0" opacity=".7"><path d="M753 61V73M753 189V201M725 89H737M853 89H865"/><path d="M774 61V73M774 189V201M725 110H737M853 110H865"/><path d="M795 61V73M795 189V201M725 131H737M853 131H865"/><path d="M816 61V73M816 189V201M725 152H737M853 152H865"/><path d="M837 61V73M837 189V201M725 173H737M853 173H865"/></g><text x="795" y="150" text-anchor="middle" font-size="52" font-weight="800" fill="#79d2c0">AF</text></g>
+<!-- AVATAR_END -->
+<text x="795" y="251" text-anchor="middle" font-size="12" fill="#93b5c4">@firmeen</text>
+</g></svg>
